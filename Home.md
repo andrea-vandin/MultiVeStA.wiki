@@ -25,7 +25,11 @@ MultiVeStA is an efficient statistical analysis tool which
 - [crowd steering scenarios](https://ieeexplore.ieee.org/document/6903715)
 
 
-**Contacts.** Please [conact us](andrea.vandin@santannapisa.it) for information on how to get MultiVeStA and how to integrate it with your simulator
+**Contacts.** Please [conact us](andrea.vandin@santannapisa.it) for information on 
+- how to get MultiVeStA and 
+- how to integrate it with your simulator
+
+We will reply shortly
 
 
 
