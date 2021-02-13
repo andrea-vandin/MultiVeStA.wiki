@@ -2,7 +2,7 @@ _Distributed Statistical Model Checking for Discrete Event Simulators and Agent-
 
 # Summary
 MultiVeStA is an efficient statistical analysis tool which 
-- can be easily integrated with existing discret-event simulators and agent-based models, 
+- can be easily integrated with existing discrete-event simulators and agent-based models, 
 - enriching them with automated and distributed statistical analysis techniques from the family of Statistical Model Checking.
 
 ### Analysis
@@ -31,11 +31,11 @@ MultiVeStA has been successfully applied in a wide range of domains including, e
 ### Contacts
 Please [conact us](andrea.vandin@santannapisa.it) for information on 
 - how to get MultiVeStA and 
-- how to integrate it with your simulator
-
+- how to integrate it with your simulator <br/>
 We will reply shortly
 
 
+---
 
 ### Replicability 
 Please use the menu on the right to access the replicability material for the paper 
