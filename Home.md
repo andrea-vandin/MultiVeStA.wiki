@@ -10,6 +10,6 @@ The tool supports:
 - Counterfactual analysis: _do the model dynamics change significantly across different parametrizations?_
 
 MultiVeStA 
-- has been created in 2012 by Stefano Sebastio and Andrea Vandin, focusing on transient analysis [find more info here](https://sysma.imtlucca.it/tools/multivesta/)
+- has been created in 2012, focusing on transient analysis [find more info here](https://sysma.imtlucca.it/tools/multivesta/)
 - has been recently refactored, adding a number of analysis techniques [as discussed here](https://arxiv.org/abs/2102.05405)
 
