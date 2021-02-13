@@ -1,22 +1,21 @@
 _Distributed Statistical Model Checking for Discrete Event Simulators and Agent-based Models_
 
-# Summary
+## Summary
 MultiVeStA is an efficient statistical analysis tool which 
 - can be easily integrated with existing discrete-event simulators and agent-based models, 
 - enriching them with automated and distributed statistical analysis techniques from the family of Statistical Model Checking.
 
-### Analysis
-The tool supports: 
+## Details
+### Supported Analysis
 - Transient analysis: _what is the expected value of a model's property at a given point in time /as time progresses?_
 - Steady-state analysis: _what is the expected value of a model's property on the long run / after it stabilizes?_
 - Ergodicity diagnosis: _does the model actually has a steady-state? / does it make sense at all to perform a steady-state analysis?_
 - Counterfactual analysis: _do the model dynamics change significantly across different parametrizations?_
 
 ### History
-MultiVeStA:
-- has been created in 2012, focusing on transient analysis [find more info here](https://sysma.imtlucca.it/tools/multivesta/)
-- has been recently deeply refactored in 2021, adding a number of analysis techniques [as discussed here](https://arxiv.org/abs/2102.05405)
-- supports any simulator written in Java, C++, Python, R, or developed within the [JMAB framework](https://sites.google.com/view/alessandro-caiani/java-macro-ab-simulation-toolkit)
+- MultiVeStA has been created in 2012, focusing on transient analysis [find more info here](https://sysma.imtlucca.it/tools/multivesta/)
+- It has been recently deeply refactored in 2021, adding a number of analysis techniques [as discussed here](https://arxiv.org/abs/2102.05405)
+- It supports any simulator written in Java, C++, Python, R, or developed within the [JMAB framework](https://sites.google.com/view/alessandro-caiani/java-macro-ab-simulation-toolkit)
 
 ### Examples of Considered models
 MultiVeStA has been successfully applied in a wide range of domains including, e.g., 
