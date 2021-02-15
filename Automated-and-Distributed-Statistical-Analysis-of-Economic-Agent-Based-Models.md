@@ -1,17 +1,23 @@
-This page provides replicability material for the draft 
+## Overview
+This page provides information on replicability material for the draft 
 - [Automated and Distributed Statistical Analysis of Economic Agent Based Models](https://arxiv.org/abs/2102.05405)
 - by Andrea Vandin, Daniele Giachini, Francesco Lamperti, Francesca Chiaromonte.
 
+**The material is available at**: [https://zenodo.org/record/4541723](https://zenodo.org/record/4541723)
+
+---
+
+## Content
 We provide two compressed folders, one for each of the two cases studies in the draft
-- [Section 6](https://alumnisssup-my.sharepoint.com/:u:/g/personal/andrea_vandin_santannapisa_it/Efxuuka4629ImoYYNSzOQwQBTY7vcqklkXZ4hsOiMDVDbA?e=hZC4q6)<br/>
-The folder contains
+- Section6.zip<br/>
+The folder contains material for replicating the analysis on the large scale macro ABM presented in Section 6 (transient and counterfactual analysis):
    - howToRunAnalysis.txt: a readme on how to perform the analysis presented in Section 6.2
    - howToPerformTTest: a readme on how to perform the t-tests presented in Section 6.3
    - distr: a folder containing MultiVeStA integrated with JMAB, and in particular with the considered benchmark model
    - Model: a folder with a number of configuration files for the model
 
-- [Sections 7, 8](https://alumnisssup-my.sharepoint.com/:u:/g/personal/andrea_vandin_santannapisa_it/ET9ZAHB_eOxHhQ2_Zkk-LjIBcXRoWDSaEKENrZ4VJs0c2g?e=qKxKhZ)<br/>
-The folder contains
+- Sections7_8.zip<br/>
+The folder contains material for replicating the analysis on the ABM model of market selection presented in Section 7 (steady-state analysis) and Section 8 (ergodicity diagnosis):
    - README_Sec7.txt: a readme on how to perform the experiments in Section 7
    - README_Sec8.txt: a readme on how to perform the experiments in Section 8
    - mvMarket.jar: a Java executable containing MultiVeStA integrated with the model considered in the sections
