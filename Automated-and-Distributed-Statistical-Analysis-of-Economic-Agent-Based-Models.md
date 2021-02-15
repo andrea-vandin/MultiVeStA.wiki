@@ -7,7 +7,7 @@ This page provides information on replicability material for the draft
 
 ---
 
-## Content
+## Content description
 We provide two compressed folders, one for each of the two cases studies in the draft
 - Section6.zip<br/>
 The folder contains material for replicating the analysis on the large scale macro ABM presented in Section 6 (transient and counterfactual analysis):
