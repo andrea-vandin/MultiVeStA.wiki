@@ -11,11 +11,17 @@ MultiVeStA is an efficient statistical analysis tool which
 
 ## Supported Analysis
 1. **Transient analysis**: _what is the expected value of a model's property at a given point in time /as time progresses?_
-![Statistically reliable counterfactual analysis](https://github.com/andrea-vandin/MultiVeStA/raw/master/wiki/counterfactual.jpg)
-
 2. **Counterfactual analysis**: _do the model dynamics change significantly across different parametrizations?_
-
-![Statistically reliable counterfactual analysis](https://github.com/andrea-vandin/MultiVeStA/raw/master/wiki/counterfactual.jpg)
+![Statistically reliable transient and counterfactual analysis](https://github.com/andrea-vandin/MultiVeStA/raw/master/wiki/counterfactual.jpg)
+   - We analyze the average bankrupcty and unemployment rates in each time point (a quarter) from 1 to 400 (800 properties in total) of a large macro ABM from [Caiani et al. (2016)](https://www.sciencedirect.com/science/article/abs/pii/S0165188915301020)
+   - We compare the results obtained for two configurations: 
+     - Left column: analysis using the _de facto standard_ setting of 100 simulations for all property/time point; 
+     - Right column: analysis using the _correct_ number of simulations for each property/time point
+   - First row: confidence bands for the properties studied for 2 different parametrizations (green/red) - __no significant significant differences in the two columns__
+   - Second row: T-test _do the results significantly differe across the red/green parametrizations_? - __the use of a correct number of simulations allows to bettere distinguish the two parametrizations__
+   - Third row: Power of the T-tests - 
+     - __the use of 100 simulations leads to a power below any acceptable threshold ([Secchi and Seri, 2017](https://link.springer.com/article/10.1007/s10588-016-9218-0))__ 
+     - __the use of the correct number of simulations gives power above the commonly accepted threshold of 0.8 ([Secchi and Seri, 2017](https://link.springer.com/article/10.1007/s10588-016-9218-0))__
 
 3. **Steady-state analysis**: _what is the expected value of a model's property on the long run / after it stabilizes?_
 4. **Ergodicity diagnosis**: _does the model actually has a steady-state? / does it make sense at all to perform a steady-state analysis?_
