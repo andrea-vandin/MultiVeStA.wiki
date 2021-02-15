@@ -9,6 +9,8 @@ MultiVeStA is an efficient statistical analysis tool which
 - allows to distribute simulations in the cores of a machine or in a network _for free_
 <img src="https://github.com/andrea-vandin/MultiVeStA/raw/master/wiki/extensibleParallelArchitecture.jpg" width="700" alt="The extensible parallel architecture of MultiVeStA">
 
+### Please find details in our recent [paper presenting the novel MultiVeStA developments](https://arxiv.org/abs/2102.05405) 
+
 ## Supported Analysis
 1. **Transient analysis**: _what is the expected value of a model's property at a given point in time/as time progresses?_
 2. **Counterfactual analysis**: _do the model dynamics change significantly across different parametrizations?_
