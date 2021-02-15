@@ -62,7 +62,7 @@ MultiVeStA has been successfully applied in a wide range of domains including, e
 - [middleware for reliable distributed systems](https://tcs.unica.it/news/acontract-orientedmiddleware)
 
 ## Contacts
-Please [conact us](andrea.vandin@santannapisa.it) for information on 
+Please [contact us](andrea.vandin@santannapisa.it) for information on 
 - how to get MultiVeStA and 
 - how to integrate it with your simulator <br/>
 We will reply shortly
