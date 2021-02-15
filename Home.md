@@ -31,10 +31,10 @@ MultiVeStA is an efficient statistical analysis tool which
    - We compare the results obtained for two analysis configurations, using as _ground truth_ the analytical solutions to the model by [Bottazzi and Giachini (2019)](https://dl.acm.org/doi/10.5555/2893873.2893987) 
      - Left column: a __manual__ procedure followed by [Kets et al. (2014)](https://dl.acm.org/doi/10.5555/2893873.2893987) using an __arbitrarily chosen warmup__ estimation
      - Right column: an __automated__ analysis by MultiVeStA applying advanced statistical procedures to estimate the warmup period and the steady-state properties
-   - First row: each bar denotes the agents' wealth share at steady state for different model parametrizations (the x-axis)
+   - First row: each bar denotes the agents' wealth share at steady state for different value of the parameter given in the x-axis
      - Kets et al. (2014) __erroneously__ conclude that there exist configurations for which __all three agents survive__
      - MultiVeStA __correctly__ shows that no model configuration leads to the survival of all agents
-   - Second row: we study how the steady-state market price changes through different parametrizations, comparing it with parameter $\pi^*$ 
+   - Second row: we study how the steady-state market price changes through different parametrizations, comparing it with the parameter
      - Kets et al. (2014) __erroneously__ conclude that it is __never possible to distinguish__ the market price from the parameter
      - MultiVeStA __correctly__ estimates that the two quantities __almost never coincide__.
 
