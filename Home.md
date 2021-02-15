@@ -49,7 +49,7 @@ MultiVeStA is an efficient statistical analysis tool which
 - It has been recently deeply refactored in 2021, adding a number of analysis techniques [as discussed here](https://arxiv.org/abs/2102.05405)
 - It supports any simulator written 
   - in Java, C++, Python, R, 
-  - or developed within the frameworks [JMAB](https://sites.google.com/view/alessandro-caiani/java-macro-ab-simulation-toolkit), [DESMO-J][http://desmoj.sourceforge.net/home.html], [PMaude](), [DEUS](https://github.com/dsg-unipr/deus/), [QFLAN](https://github.com/qflanTeam/QFLan), [RisQFLan](https://github.com/RisQFLan/RisQFLan/wiki), [ERODE](https://www.erode.eu/), [BioPEPA](http://homepages.inf.ed.ac.uk/jeh/Bio-PEPA/biopepa.html), [ONE](http://dl.acm.org/citation.cfm?id=2837039)
+  - or developed within the frameworks [JMAB](https://sites.google.com/view/alessandro-caiani/java-macro-ab-simulation-toolkit), [DESMO-J](http://desmoj.sourceforge.net/home.html), [PMaude](https://alumnisssup-my.sharepoint.com/:u:/g/personal/andrea_vandin_santannapisa_it/EShosT_Ph4BAhHs9PmBf07MBC4yGpS4SJTZF0dLgHgjRZA?e=aRZNOb), [DEUS](https://github.com/dsg-unipr/deus/), [QFLAN](https://github.com/qflanTeam/QFLan), [RisQFLan](https://github.com/RisQFLan/RisQFLan/wiki), [ERODE](https://www.erode.eu/), [BioPEPA](http://homepages.inf.ed.ac.uk/jeh/Bio-PEPA/biopepa.html), [ONE](http://dl.acm.org/citation.cfm?id=2837039)
 
 ### Examples of Considered models/simulatiors
 MultiVeStA has been successfully applied in a wide range of domains including, e.g., 
