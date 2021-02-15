@@ -1,4 +1,4 @@
-_Simulation-based analysis made easy_
+_Simulation-based analysis made easy and reliable_
 <img src="https://github.com/andrea-vandin/MultiVeStA/raw/master/wiki/multivesta.jpg" width="1000" alt="The MultiVeStA approach to automated simulation-based analysis">
 
 
@@ -10,7 +10,7 @@ MultiVeStA is an efficient statistical analysis tool which
 <img src="https://github.com/andrea-vandin/MultiVeStA/raw/master/wiki/extensibleParallelArchitecture.jpg" width="700" alt="The extensible parallel architecture of MultiVeStA">
 
 ## Supported Analysis
-1. **Transient analysis**: _what is the expected value of a model's property at a given point in time /as time progresses?_
+1. **Transient analysis**: _what is the expected value of a model's property at a given point in time/as time progresses?_
 2. **Counterfactual analysis**: _do the model dynamics change significantly across different parametrizations?_
 <img src="https://github.com/andrea-vandin/MultiVeStA/raw/master/wiki/transientAndCounterfactual.jpg" width="850" alt="Statistically reliable transient and counterfactual analysis"><br/>
    - We perform a transient analysis of the average number of bankruptcies in each of the first 400 time points (quarters) of a large macro ABM from [Caiani et al. (2016)](https://www.sciencedirect.com/science/article/abs/pii/S0165188915301020)
@@ -18,22 +18,38 @@ MultiVeStA is an efficient statistical analysis tool which
      - Left column: analysis using the common choice of __100 simulations__ for all time points
      - Right column: analysis using the __correct number of simulations__ for each time point
    - First row: confidence bands for the properties studied for 2 different parametrizations (green/red) 
-     - __No significant significant differences in the two columns__
-   - Second row: T-test _do the results significantly differe across the red/green parametrizations_? 
+     - __No significant differences in the two columns__
+   - Second row: T-test _do the results significantly differ across the red/green parametrizations_? 
      - __The use of a correct number of simulations allows to better distinguish the two parametrizations__
-   - Third row: Power of the T-tests - 
-     - __Using 100 simulations leads to power below any acceptable threshold ([Secchi and Seri, 2017](https://link.springer.com/article/10.1007/s10588-016-9218-0))__ 
-     - __Using the correct number of simulations gives power above the commonly accepted threshold of 0.8 ([Secchi and Seri, 2017](https://link.springer.com/article/10.1007/s10588-016-9218-0))__
+   - Third row: Power of the T-tests
+     - Using __100 simulations__ leads to __power below acceptable thresholds__ ([Secchi and Seri, 2017](https://link.springer.com/article/10.1007/s10588-016-9218-0))
+     - Using the __correct number of simulations__ gives __power above the commonly accepted threshold__ of 0.8 ([Secchi and Seri, 2017](https://link.springer.com/article/10.1007/s10588-016-9218-0))
 
 3. **Steady-state analysis**: _what is the expected value of a model's property on the long run / after it stabilizes?_
-4. **Ergodicity diagnosis**: _does the model actually has a steady-state? / does it make sense at all to perform a steady-state analysis?_
+<img src="https://github.com/andrea-vandin/MultiVeStA/raw/master/wiki/steadystate.jpg" width="850" alt="Statistically reliable steady-state analysis"><br/>
+   - We perform a steady-state analysis of the agents' wealth and market price in an ABM model of market selection with 3 agents [(Kets et al. 2014)](https://dl.acm.org/doi/10.5555/2893873.2893987)
+   - We compare the results obtained for two analysis configurations, using as _ground truth_ the analytical solutions to the model by [Bottazzi and Giachini (2019)](https://dl.acm.org/doi/10.5555/2893873.2893987) 
+     - Left column: a __manual__ procedure followed by [Kets et al. (2014)](https://dl.acm.org/doi/10.5555/2893873.2893987) using an __arbitrarily chosen warmup__ estimation
+     - Right column: an __automated__ analysis by MultiVeStA applying advanced statistical procedures to estimate the warmup period and the steady-state properties
+   - First row: each bar denotes the agents' wealth share at steady state for different model parametrizations (the x-axis)
+     - Kets et al. (2014) __erroneously__ conclude that there exist configurations for which __all three agents survive__
+     - MultiVeStA __correctly__ shows that no model configuration leads to the survival of all agents
+   - Second row: we study how the steady-state market price changes through different parametrizations, comparing it with parameter $\pi^*$ 
+     - Kets et al. (2014) __erroneously__ conclude that it is __never possible to distinguish__ the market price from the parameter
+     - MultiVeStA __correctly__ estimates that the two quantities __almost never coincide__.
 
+4. **Ergodicity diagnosis**: _does the model actually has a steady-state? / does it make sense at all to perform a steady-state analysis?_
+<img src="https://github.com/andrea-vandin/MultiVeStA/raw/master/wiki/ergodicitydiagnosis.jpg" width="1000" alt="The MultiVeStA methodology for ergodicity diagnosis"><br/>
+   - Not all models and properties admit a steady-state analysis, simply because not all have a steady-state value.
+   - MultiVeStA offers a methodology based on two complementary automated steady-state analysis techniques (autoRD and autoBM) to perform ergodicity diagnosis, informing the modeller on whether it makes sense at all to perform a steady-state analysis
 
 ## History
 ### Development
 - MultiVeStA has been created in 2012, focusing on transient analysis [find more info here](https://sysma.imtlucca.it/tools/multivesta/)
 - It has been recently deeply refactored in 2021, adding a number of analysis techniques [as discussed here](https://arxiv.org/abs/2102.05405)
-- It supports any simulator written in Java, C++, Python, R, or developed within the [JMAB framework](https://sites.google.com/view/alessandro-caiani/java-macro-ab-simulation-toolkit)
+- It supports any simulator written 
+  - in Java, C++, Python, R, 
+  - or developed within the frameworks [JMAB](https://sites.google.com/view/alessandro-caiani/java-macro-ab-simulation-toolkit), [DESMO-J][http://desmoj.sourceforge.net/home.html], [PMaude](), [DEUS](https://github.com/dsg-unipr/deus/), [QFLAN](https://github.com/qflanTeam/QFLan), [RisQFLan](https://github.com/RisQFLan/RisQFLan/wiki), [ERODE](https://www.erode.eu/), [BioPEPA](http://homepages.inf.ed.ac.uk/jeh/Bio-PEPA/biopepa.html), [ONE](http://dl.acm.org/citation.cfm?id=2837039)
 
 ### Examples of Considered models/simulatiors
 MultiVeStA has been successfully applied in a wide range of domains including, e.g., 
@@ -43,7 +59,7 @@ MultiVeStA has been successfully applied in a wide range of domains including, e
 - [biological systems](https://link.springer.com/chapter/10.1007%2F978-3-319-66845-1_10)
 - robotic scenarios with planning capabilities [example 1](https://link.springer.com/chapter/10.1007/978-3-319-28934-2_1), [example 2](https://link.springer.com/chapter/10.1007%2F978-3-642-54624-2_10)
 - [crowd steering scenarios](https://ieeexplore.ieee.org/document/6903715)
-
+- [middleware for reliable distributed systems](https://tcs.unica.it/news/acontract-orientedmiddleware)
 
 ## Contacts
 Please [conact us](andrea.vandin@santannapisa.it) for information on 
