@@ -1,25 +1,33 @@
 _Simulation-based analysis made easy_
+<img src="https://github.com/andrea-vandin/MultiVeStA/raw/master/wiki/multivesta.jpg" width="1000" alt="The MultiVeStA approach to automated simulation-based analysis">
+
 
 ## Summary
 MultiVeStA is an efficient statistical analysis tool which 
 - can be easily integrated with existing discrete-event simulators and agent-based models
-- enriching them with automated and distributed statistical analysis techniques from the family of Statistical Model Checking.
+- enriching them with automated statistical analysis techniques from the family of Statistical Model Checking
+- allows to distribute simulations in the cores of a machine or in a network _for free_
+<img src="https://github.com/andrea-vandin/MultiVeStA/raw/master/wiki/extensibleParallelArchitecture.jpg" width="1000" alt="The extensible parallel architecture of MultiVeStA">
 
-## Details
-### Supported Analysis
-- **Transient analysis**: _what is the expected value of a model's property at a given point in time /as time progresses?_
-- **Counterfactual analysis**: _do the model dynamics change significantly across different parametrizations?_
-- **Steady-state analysis**: _what is the expected value of a model's property on the long run / after it stabilizes?_
-- **Ergodicity diagnosis**: _does the model actually has a steady-state? / does it make sense at all to perform a steady-state analysis?_
+## Supported Analysis
+1. **Transient analysis**: _what is the expected value of a model's property at a given point in time /as time progresses?_
+![Statistically reliable counterfactual analysis](https://github.com/andrea-vandin/MultiVeStA/raw/master/wiki/counterfactual.jpg)
 
-![Statistically reliable counterfactual analysis](https://github.com/andrea-vandin/MultiVeStA/raw/master/wiki/counterfactual.pdf)
+2. **Counterfactual analysis**: _do the model dynamics change significantly across different parametrizations?_
 
-### History
+![Statistically reliable counterfactual analysis](https://github.com/andrea-vandin/MultiVeStA/raw/master/wiki/counterfactual.jpg)
+
+3. **Steady-state analysis**: _what is the expected value of a model's property on the long run / after it stabilizes?_
+4. **Ergodicity diagnosis**: _does the model actually has a steady-state? / does it make sense at all to perform a steady-state analysis?_
+
+
+## History
+### Development
 - MultiVeStA has been created in 2012, focusing on transient analysis [find more info here](https://sysma.imtlucca.it/tools/multivesta/)
 - It has been recently deeply refactored in 2021, adding a number of analysis techniques [as discussed here](https://arxiv.org/abs/2102.05405)
 - It supports any simulator written in Java, C++, Python, R, or developed within the [JMAB framework](https://sites.google.com/view/alessandro-caiani/java-macro-ab-simulation-toolkit)
 
-### Examples of Considered models
+### Examples of Considered models/simulatiors
 MultiVeStA has been successfully applied in a wide range of domains including, e.g., 
 - [economical agent-based models](https://arxiv.org/abs/2102.05405), 
 - [engineering of highly-configurable systems](https://ieeexplore.ieee.org/document/8405597/), 
@@ -29,7 +37,7 @@ MultiVeStA has been successfully applied in a wide range of domains including, e
 - [crowd steering scenarios](https://ieeexplore.ieee.org/document/6903715)
 
 
-### Contacts
+## Contacts
 Please [conact us](andrea.vandin@santannapisa.it) for information on 
 - how to get MultiVeStA and 
 - how to integrate it with your simulator <br/>
