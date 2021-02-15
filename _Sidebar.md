@@ -1,3 +1,3 @@
-* [Home](https://github.com/EMbeDS-education/StatsAndComputing20202021/wiki/Home)
+* [Home](https://github.com/andrea-vandin/MultiVeStA/wiki)
 * Replicability
   * [Automated and Distributed Statistical Analysis of Economic Agent Based Models](https://github.com/andrea-vandin/MultiVeStA/wiki/Automated-and-Distributed-Statistical-Analysis-of-Economic-Agent-Based-Models)
