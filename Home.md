@@ -12,6 +12,8 @@ MultiVeStA is an efficient statistical analysis tool which
 - **Steady-state analysis**: _what is the expected value of a model's property on the long run / after it stabilizes?_
 - **Ergodicity diagnosis**: _does the model actually has a steady-state? / does it make sense at all to perform a steady-state analysis?_
 
+![Statistically reliable counterfactual analysis](https://github.com/andrea-vandin/MultiVeStA/raw/master/wiki/counterfactual.pdf)
+
 ### History
 - MultiVeStA has been created in 2012, focusing on transient analysis [find more info here](https://sysma.imtlucca.it/tools/multivesta/)
 - It has been recently deeply refactored in 2021, adding a number of analysis techniques [as discussed here](https://arxiv.org/abs/2102.05405)
