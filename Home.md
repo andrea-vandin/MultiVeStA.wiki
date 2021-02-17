@@ -1,7 +1,6 @@
 _Simulation-based analysis made easy and reliable_
 <img src="https://github.com/andrea-vandin/MultiVeStA/raw/master/wiki/multivesta.jpg" width="1000" alt="The MultiVeStA approach to automated simulation-based analysis">
 
-
 ## Summary
 MultiVeStA is an efficient statistical analysis tool which 
 - can be easily integrated with existing discrete-event simulators and agent-based models
