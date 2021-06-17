@@ -18,13 +18,13 @@ java -jar multivesta.jar -c -m MV_python_integrator.py -sm true -f query.multiqu
 ```
 
 Where you should provide the following parameters:
-  - -f your multiquatex query
-  - -l the parallelism degree to use (across how many processes should the simulations be distributed)
-  - -ds a single delta (of the confidence interval) value for all the properties in the query, the list of delta with one value per property in the query- 
-  -a the alpha value (of the confidence interval) 
-  - -otherParams the command you type in your terminal to run pyhton 3.
+  - `-f` your multiquatex query
+  - `-l` the parallelism degree to use (across how many processes should the simulations be distributed)
+  - `-ds` a single delta (of the confidence interval) value for all the properties in the query, the list of delta with one value per property in the query
+  - `-a` the alpha value (of the confidence interval) 
+  - `-otherParams` the command you type in your terminal to run pyhton 3.
 
 In addition, 
-  - -sots is used to generate the list of random seeds used by MultiVeStA. If you provide it, the very same analysis (very same simulations) will be performed every time you run this command (for replicability). If this is not of interest, just replace '-sots 1'- -vp can be used to disable the generation of interactive plots if not needed.
+  - `-sots` is used to generate the list of random seeds used by MultiVeStA. If you provide it, the very same analysis (very same simulations) will be performed every time you run this command (for replicability). If this is not of interest, just replace '-sots 1'- -vp can be used to disable the generation of interactive plots if not needed.
 
 
