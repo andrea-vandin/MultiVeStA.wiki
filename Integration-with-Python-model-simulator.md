@@ -25,6 +25,7 @@ Where you should provide the following parameters:
   - `-otherParams` the command you type in your terminal to run pyhton 3.
 
 In addition, 
-  - `-sots` is used to generate the list of random seeds used by MultiVeStA. If you provide it, the very same analysis (very same simulations) will be performed every time you run this command (for replicability). If this is not of interest, just replace '-sots 1'- -vp can be used to disable the generation of interactive plots if not needed.
+  - `-sots` is used to generate the list of random seeds used by MultiVeStA. If you provide it, the very same analysis (very same simulations) will be performed every time you run this command (for replicability). If this is not of interest, just remove `-sots 1`
+  - `-vp` can be used to disable the generation of interactive plots if not needed.
 
 
