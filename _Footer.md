@@ -1,0 +1,1 @@
+Please navigate the wiki using the right-menu
