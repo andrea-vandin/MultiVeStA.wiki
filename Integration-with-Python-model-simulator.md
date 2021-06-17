@@ -1,7 +1,7 @@
 # How to integrate MultiVeStA with your **python** simulator
 
 1. Download 
-   - the python file to integrate your simulator/model with MultiVeStA ([MV_python_integrator.py]())
+   - the python file to integrate your simulator/model with MultiVeStA ([MV_python_integrator.py](https://github.com/andrea-vandin/MultiVeStA/raw/master/wiki/MV_python_integrator.py))
    - MultiVeStA itself ([multivesta.jar](https://alumnisssup-my.sharepoint.com/:u:/g/personal/andrea_vandin_santannapisa_it/EU7OI_GZkqtMoVB0DJcgZ5MBg8g3aPnSWdaKzE4PMAUeZg?e=h9luJG)) <br/>
 The first file contains comments regarding the simple changes to apply to perform the integration.
 
@@ -28,7 +28,3 @@ In addition, 
   - -sots is used to generate the list of random seeds used by MultiVeStA. If you provide it, the very same analysis (very same simulations) will be performed every time you run this command (for replicability). If this is not of interest, just replace '-sots 1'- -vp can be used to disable the generation of interactive plots if not needed.
 
 
----
-
-This is a preliminary page on how to actually use MultiVeStA to analyse your model/simulator.
--  **More details will be added**
