@@ -65,8 +65,10 @@ MultiVeStA has been successfully applied in a wide range of domains including, e
 ## Contacts
 Please [contact us](mailto:andrea.vandin@santannapisa.it) for information on 
 - how to get MultiVeStA and 
-- how to integrate it with your simulator <br/>
-We will reply shortly
+- how to integrate it with your simulator 
+  - we added a page on how to integrated python simulators.
+
+**We will reply shortly**
 
 
 
