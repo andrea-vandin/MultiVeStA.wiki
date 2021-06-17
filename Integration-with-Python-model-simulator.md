@@ -3,7 +3,7 @@
 1. Download 
    - The python file to integrate your simulator/model with MultiVeStA ([MV_python_integrator.py](https://github.com/andrea-vandin/MultiVeStA/raw/master/wiki/MV_python_integrator.py))
      - The file contains comments regarding the simple changes needed to perform the integration.
-   - MultiVeStA itself ([multivesta.jar](https://alumnisssup-my.sharepoint.com/:u:/g/personal/andrea_vandin_santannapisa_it/EU7OI_GZkqtMoVB0DJcgZ5MBg8g3aPnSWdaKzE4PMAUeZg?e=h9luJG)) <br/>
+   - MultiVeStA itself ([multivesta.jar](https://alumnisssup-my.sharepoint.com/:u:/g/personal/andrea_vandin_santannapisa_it/EU7OI_GZkqtMoVB0DJcgZ5MBg8g3aPnSWdaKzE4PMAUeZg?e=h9luJG))
 
 2. Once this is done, you should install some necessary python libraries. You can do this by typing in a terminal
 ```
