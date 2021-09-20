@@ -1,7 +1,7 @@
 # How to integrate MultiVeStA with your **PMaude** specifications
 
 1. Please download 
-    - [PMaude.zip](https://alumnisssup-my.sharepoint.com/:u:/g/personal/andrea_vandin_santannapisa_it/EVoxU5YCH2dHht5lpaw0ue8BALFNRiL5hr7K32BvQHKZ1g?e=zm88K3)
+    - [PMaude.zip](https://alumnisssup-my.sharepoint.com/:u:/g/personal/andrea_vandin_santannapisa_it/EVoxU5YCH2dHht5lpaw0ue8BALFNRiL5hr7K32BvQHKZ1g?e=v0Zy0x)
     - MultiVeStA itself ([multivesta.jar](https://alumnisssup-my.sharepoint.com/:u:/g/personal/andrea_vandin_santannapisa_it/EU7OI_GZkqtMoVB0DJcgZ5MBEnhQWJjWKUDwSkSwTRDJIA?e=5aaDGj))
 
 2. Decompress the zip archive and replace multivesta.jar with the downloaded one.
