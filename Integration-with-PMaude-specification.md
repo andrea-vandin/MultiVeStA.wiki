@@ -7,7 +7,8 @@
 2. Decompress the zip archive and replace multivesta.jar with the downloaded one.
 
 3. Look at what is contained in the archive
-   - a model of a dice in PMaude (dice.maude and apmaude.maude)
+   - a readme file with all necessary information (README.txt)
+   - a model of a dice in PMaude (dice.maude)
    - two multiquatex queries to study the probability of extracting 
      - the face 1 (multiquatex/probExtract1.multiquatex), and 
      - each face (multiquatex/probExtractEachFace.multiquatex)
