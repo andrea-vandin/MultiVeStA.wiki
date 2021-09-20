@@ -4,5 +4,5 @@
 * [Presentations](https://github.com/andrea-vandin/MultiVeStA/wiki/presentations)
 * Information usage
   * [Integration with Python model/simulator](https://github.com/andrea-vandin/MultiVeStA/wiki/Integration-with-Python-model-simulator)
-  * [Integration with PMaude specification](https://github.com/andrea-vandin/MultiVeStA/wiki/Integration-with-PMaude-specification)
+  * [Integration with PMaude specifications](https://github.com/andrea-vandin/MultiVeStA/wiki/Integration-with-PMaude-specification)
   * More information will be added
