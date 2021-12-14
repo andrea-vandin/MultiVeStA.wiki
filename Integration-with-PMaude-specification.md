@@ -14,7 +14,11 @@
      - each face (multiquatex/probExtractEachFace.multiquatex)
    - example commands to perform different analysis using 
      - Mac (runMultivestaMAC.sh)
-     - linux 64 bits (runMultivestaLinux64.sh).
+     - linux 64 bits (runMultivestaLinux64.sh)
+   - troubleshooting guides to solve problems that might arise on 
+     - Mac (troubleShootingMac.txt)
+     - linux (troubleShootingLinux.txt)
+
 
 4. Open a command line/terminal from inside the PMaude folder, choose one of the commands from the sh files, and run it. You should get the expected results.
 
