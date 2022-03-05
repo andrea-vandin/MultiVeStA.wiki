@@ -11,7 +11,7 @@ A non-complete list of supported simulators in alphabetic order __TO BE UPDATED_
   <li><a href="https://danielreijsbergen.files.wordpress.com/2016/10/bus/_modelling1.pdf">Edinburgh Bus Simulator</a>: a tool for the analysis of public transportation systems</li>
   <li><a href="http://www.erode.eu/">ERODE</a>: Evaluation and Reduction of Ordinary Differential Equations
   <li><a href="https://github.com/qflanTeam/QFLan/wiki">QFLan</a>: a probabilistic feature-oriented language with quantitative constraints for product families</li>
-  <li><href="https://github.com/RisQFLan/RisQFLan/wiki">RisQFLan</a>: Quantitative Security Risk Modeling and Analysis using QFLan</li>
+  <li><a href="https://github.com/RisQFLan/RisQFLan/wiki">RisQFLan</a>: Quantitative Security Risk Modeling and Analysis using QFLan</li>
   <li><a href="http://sysma.lab.imtlucca.it/misscel/">MISSCEL</a>: an interpreter and simulator for the Service Component Ensemble Language</li>
   <li><a href="https://www.netlab.tkk.fi/tutkimus/dtn/theone/">ONE</a>: the Opportunistic Network Environment discrete event simulator (details on integration and contributors are provided here)</li>
   <li><a href="http://link.springer.com/chapter/10.1007%2F978-3-319-28934-2_1">OnPlan</a>: a framework for simulation-based online planning</li>
@@ -19,5 +19,5 @@ A non-complete list of supported simulators in alphabetic order __TO BE UPDATED_
   <li>Any <a href="https://www.python.org/">Python</a> simulator, using <a href="http://py4j.sourceforge.net/">Py4J</a></li>
   <li>A built in DTMC and CTMC engine</li>
   <li>other simulators coming soon</li>
-  <li>…and yours with just few lines of code (<a href="mailto:anvan@dtu.dk;stefano.sebastio@imtlucca.it">contact us</a>!).</li>
+  <li>…and yours with just few lines of code (<a href="mailto:a.vandin@santannapisa.it">contact us</a>!).</li>
 </ul>
