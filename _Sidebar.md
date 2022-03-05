@@ -7,3 +7,4 @@
   * [Integration with PMaude specifications](https://github.com/andrea-vandin/MultiVeStA/wiki/Integration-with-PMaude-specification)
   * More information will be added
 * [Further supported simulators](https://github.com/andrea-vandin/MultiVeStA/wiki/Further-supported-simulators) (To be updated)
+* [Papers](https://github.com/andrea-vandin/MultiVeStA/wiki/Papers) (To be updated)
