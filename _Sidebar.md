@@ -1,5 +1,5 @@
 * [Home](https://github.com/andrea-vandin/MultiVeStA/wiki)
-* Replicability
+* __Replicability__
   * [Automated and Distributed Statistical Analysis of Economic Agent Based Models](https://github.com/andrea-vandin/MultiVeStA/wiki/Automated-and-Distributed-Statistical-Analysis-of-Economic-Agent-Based-Models)
 * [Presentations](https://github.com/andrea-vandin/MultiVeStA/wiki/presentations)
 * Information usage
