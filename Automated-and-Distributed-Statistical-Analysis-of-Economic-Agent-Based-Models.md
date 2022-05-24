@@ -1,11 +1,20 @@
-## Overview
+# Overview
 This page provides information on replicability material for the draft 
 - [Automated and Distributed Statistical Analysis of Economic Agent Based Models](https://arxiv.org/abs/2102.05405)
 - by Andrea Vandin, Daniele Giachini, Francesco Lamperti, Francesca Chiaromonte.
 
-**The material is available at**: [https://zenodo.org/record/4541723](https://zenodo.org/record/4541723)
-
 ---
+
+# Final version (first submission)
+
+- Draft Automated and Distributed Statistical Analysis of Economic Agent Based Models _TO APPEAR_
+- **The material is available at**: [_TO APPEAR_](_TO APPEAR_)
+
+# Pre-print version (first submission)
+
+- [Draft Automated and Distributed Statistical Analysis of Economic Agent Based Models](https://arxiv.org/abs/2102.05405)
+
+- **The material is available at**: [https://zenodo.org/record/4541723](https://zenodo.org/record/4541723)
 
 ## Content description
 We provide two compressed folders, one for each of the two cases studies in the draft
