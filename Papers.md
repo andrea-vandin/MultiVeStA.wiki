@@ -5,7 +5,7 @@
     <p><a href="http://dl.acm.org/citation.cfm?id=2631884">MultiVeStA: Statistical Model Checking for Discrete Event Simulators</a>, Stefano Sebastio, Andrea Vandin, VALUETOOLS’13 (<strong>please cite this work</strong>) (<a href="http://eprints.imtlucca.it/1798/">extended version</a>)</p>
   </li>
  <li>
-    <p><a href="https://arxiv.org/abs/2102.05405">Automated and Distributed Statistical Analysis of Economic Agent Based Models</a>, Andrea Vandin, Daniele Giachini, Francesco Lamperti, Francesca Chiaromonte, UNDER REVIEW 2022 </p>
+    <p><a href="https://arxiv.org/abs/2102.05405">Automated and Distributed Statistical Analysis of Economic Agent Based Models [pre-print version]</a>, Andrea Vandin, Daniele Giachini, Francesco Lamperti, Francesca Chiaromonte, UNDER REVIEW 2022 </p>
   </li>
 
   <li>
