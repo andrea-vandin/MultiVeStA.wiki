@@ -6,12 +6,12 @@ This page provides information on replicability material for the draft
 
 ---
 
-# Final version (first submission)
+# Final version (editor's link)
 
 - Draft Automated and Distributed Statistical Analysis of Economic Agent Based Models _TO APPEAR_
 - **The material is available at**: [_TO APPEAR_](_TO APPEAR_)
 
-# Pre-print version (first submission)
+# Pre-print version (first submission, available for free on arxiv)
 
 - [Draft Automated and Distributed Statistical Analysis of Economic Agent Based Models](https://arxiv.org/abs/2102.05405)
 
