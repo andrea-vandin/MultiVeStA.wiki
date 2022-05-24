@@ -8,7 +8,7 @@ MultiVeStA is an efficient statistical analysis tool which
 - allows to distribute simulations in the cores of a machine or in a network _for free_
 <img src="https://github.com/andrea-vandin/MultiVeStA/raw/master/wiki/extensibleParallelArchitecture.jpg" width="700" alt="The extensible parallel architecture of MultiVeStA">
 
-### Please find details in our recent [paper presenting the novel MultiVeStA developments](https://arxiv.org/abs/2102.05405) 
+### Please find details in our recent paper presenting the novel MultiVeStA developments (see replicability page on the left menu 
 
 ## Supported Analysis
 1. **Transient analysis**: _what is the expected value of a model's property at a given point in time/as time progresses?_
@@ -47,14 +47,14 @@ MultiVeStA is an efficient statistical analysis tool which
 ## History
 ### Development
 - MultiVeStA has been created in 2012, focusing on transient analysis [find more info here](https://sysma.imtlucca.it/tools/multivesta/)
-- It has been recently deeply refactored in 2021, adding a number of analysis techniques [as discussed here](https://arxiv.org/abs/2102.05405)
+- It has been recently deeply refactored in 2021, adding a number of analysis techniques (as discussed in the draft available in the replicability page of our right-menu
 - It supports any simulator written 
   - in Java, C++, Python, R, 
   - or developed within several frameworks, including [JMAB](https://sites.google.com/view/alessandro-caiani/java-macro-ab-simulation-toolkit), [DESMO-J](http://desmoj.sourceforge.net/home.html), [PMaude](https://alumnisssup-my.sharepoint.com/:u:/g/personal/andrea_vandin_santannapisa_it/EShosT_Ph4BAhHs9PmBf07MBBzeBIKNuVyrlJtiNLDvNZA?e=9nCH6P), [DEUS](https://github.com/dsg-unipr/deus/), [QFLAN](https://github.com/qflanTeam/QFLan), [RisQFLan](https://github.com/RisQFLan/RisQFLan/wiki), [ERODE](https://www.erode.eu/), [BioPEPA](http://homepages.inf.ed.ac.uk/jeh/Bio-PEPA/biopepa.html), [ONE](http://dl.acm.org/citation.cfm?id=2837039)
 
 ### Examples of Considered models/simulatiors
 MultiVeStA has been successfully applied in a wide range of domains including, e.g., 
-- [economical agent-based models](https://arxiv.org/abs/2102.05405), 
+- economical agent-based models (see the replicability page in the right-menu), 
 - [engineering of highly-configurable systems](https://ieeexplore.ieee.org/document/8405597/), 
 - public transportation systems in smart cities [example 1](https://link.springer.com/chapter/10.1007%2F978-3-319-66845-1_10), [example 2](https://link.springer.com/chapter/10.1007%2F978-3-319-47166-2_46), [example 3](https://link.springer.com/chapter/10.1007%2F978-3-319-10181-1_5)
 - [biological systems](https://link.springer.com/chapter/10.1007%2F978-3-319-66845-1_10)
@@ -76,4 +76,3 @@ Please [contact us](mailto:andrea.vandin@santannapisa.it) for information on
 
 ### Replicability 
 Please use the menu on the right to access the replicability material for recent papers
-- [Automated and Distributed Statistical Analysis of Economic Agent-Based Models](https://arxiv.org/abs/2102.05405), Vandin, Giachini, Lamperti, Chiaromonte
