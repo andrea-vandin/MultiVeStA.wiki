@@ -1,7 +1,8 @@
 # Overview
 This page provides information on replicability material for the draft 
-- [Automated and Distributed Statistical Analysis of Economic Agent Based Models](https://arxiv.org/abs/2102.05405)
-- by Andrea Vandin, Daniele Giachini, Francesco Lamperti, Francesca Chiaromonte.
+- Automated and Distributed Statistical Analysis of Economic Agent Based Models
+- by Andrea Vandin, Daniele Giachini, Francesco Lamperti, Francesca Chiaromonte
+- Published at XXXX on XXXX
 
 ---
 
