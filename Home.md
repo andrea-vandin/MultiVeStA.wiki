@@ -46,7 +46,7 @@ MultiVeStA is an efficient statistical analysis tool which
 
 ## History
 ### Development
-- MultiVeStA has been created in 2012, focusing on transient analysis [find more info here](https://sysma.imtlucca.it/tools/multivesta/)
+- MultiVeStA has been created in 2012, focusing on transient analysis [find more info here](https://sysma.imtlucca.it/tools/tool_multivesta/)
 - It has been recently deeply refactored in 2021, adding a number of analysis techniques (as discussed in the draft available in the replicability page of our right-menu
 - It supports any simulator written 
   - in Java, C++, Python, R, 
