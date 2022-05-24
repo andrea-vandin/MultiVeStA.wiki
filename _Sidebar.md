@@ -5,6 +5,7 @@
 * Information usage
   * [Integration with Python model/simulator](https://github.com/andrea-vandin/MultiVeStA/wiki/Integration-with-Python-model-simulator)
   * [Integration with NetLogo model](https://github.com/andrea-vandin/MultiVeStA/wiki/Integration-with-NetLogo-model-simulator)
+  * [Integration with R model/simulator](https://github.com/andrea-vandin/MultiVeStA/wiki/Integration-with-R-model-simulator)
   * [Integration with PMaude specifications](https://github.com/andrea-vandin/MultiVeStA/wiki/Integration-with-PMaude-specification)
   * More information will be added
 * [Further supported simulators](https://github.com/andrea-vandin/MultiVeStA/wiki/Further-supported-simulators) (To be updated)
