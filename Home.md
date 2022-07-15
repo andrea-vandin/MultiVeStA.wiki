@@ -6,7 +6,7 @@ MultiVeStA is an efficient statistical analysis tool which
 - can be easily integrated with existing discrete-event simulators and agent-based models
 - enriching them with automated statistical analysis techniques from the family of Statistical Model Checking
 - allows to distribute simulations in the cores of a machine or in a network _for free_
-<img src="https://github.com/andrea-vandin/MultiVeStA/raw/master/wiki/extensibleParallelArchitecture.jpg" width="700" alt="The extensible parallel architecture of MultiVeStA">
+<img src="https://github.com/andrea-vandin/MultiVeStA/raw/master/wiki/Architecture.png" width="700" alt="The extensible parallel architecture of MultiVeStA">
 
 ### Please find details in our recent paper presenting the novel MultiVeStA developments (see replicability page on the left menu 
 
