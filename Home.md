@@ -49,8 +49,8 @@ MultiVeStA is an efficient statistical analysis tool which
 - MultiVeStA has been created in 2012, focusing on transient analysis [find more info here](https://sysma.imtlucca.it/tools/tool_multivesta/)
 - It has been recently deeply refactored in 2021, adding a number of analysis techniques (as discussed in the draft available in the replicability page of our right-menu
 - It supports any simulator written 
-  - in Java, C++, Python, R, 
-  - or developed within several frameworks, including [JMAB](https://sites.google.com/view/alessandro-caiani/java-macro-ab-simulation-toolkit), [DESMO-J](http://desmoj.sourceforge.net/home.html), [PMaude](https://alumnisssup-my.sharepoint.com/:u:/g/personal/andrea_vandin_santannapisa_it/EShosT_Ph4BAhHs9PmBf07MBBzeBIKNuVyrlJtiNLDvNZA?e=9nCH6P), [DEUS](https://github.com/dsg-unipr/deus/), [QFLAN](https://github.com/qflanTeam/QFLan), [RisQFLan](https://github.com/RisQFLan/RisQFLan/wiki), [ERODE](https://www.erode.eu/), [BioPEPA](http://homepages.inf.ed.ac.uk/jeh/Bio-PEPA/biopepa.html), [ONE](http://dl.acm.org/citation.cfm?id=2837039)
+  - in Java, C++, Python, R,
+  - or developed within several frameworks, including [NetLogo](https://ccl.northwestern.edu/netlogo/) [JMAB](https://sites.google.com/view/alessandro-caiani/java-macro-ab-simulation-toolkit), [DESMO-J](http://desmoj.sourceforge.net/home.html), [PMaude](https://alumnisssup-my.sharepoint.com/:u:/g/personal/andrea_vandin_santannapisa_it/EShosT_Ph4BAhHs9PmBf07MBBzeBIKNuVyrlJtiNLDvNZA?e=9nCH6P), [DEUS](https://github.com/dsg-unipr/deus/), [QFLAN](https://github.com/qflanTeam/QFLan), [RisQFLan](https://github.com/RisQFLan/RisQFLan/wiki), [ERODE](https://www.erode.eu/), [BioPEPA](http://homepages.inf.ed.ac.uk/jeh/Bio-PEPA/biopepa.html), [ONE](http://dl.acm.org/citation.cfm?id=2837039)
 
 ### Examples of Considered models/simulatiors
 MultiVeStA has been successfully applied in a wide range of domains including, e.g., 
