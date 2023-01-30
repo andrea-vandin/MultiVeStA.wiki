@@ -9,7 +9,7 @@ This page provides information on replicability material for the draft
 # Final version (editor's link)
 
 - [Automated and Distributed Statistical Analysis of Economic Agent-Based Models](https://www.sciencedirect.com/science/article/pii/S0165188922001634)
-- **The material is available at**: [ZENODO](https://zenodo.org/record/6625097#.YqDg_hNBzdo)
+- **The preprint and replication material is available at**: [ZENODO](https://zenodo.org/record/6625097#.Y9ePHOzMIkh)
 
 # Pre-print version (first submission, available for free on arxiv)
 
