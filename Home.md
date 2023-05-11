@@ -76,3 +76,14 @@ Please [contact us](mailto:andrea.vandin@santannapisa.it) for information on
 
 ### Replicability 
 Please use the menu on the right to access the replicability material for recent papers
+
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-P2C1DTMR0S"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-P2C1DTMR0S');
+</script>
