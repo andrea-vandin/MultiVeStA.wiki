@@ -52,7 +52,7 @@ MultiVeStA is an efficient statistical analysis tool which
   - in Java, C++, Python, R,
   - or developed within several frameworks, including [NetLogo](https://ccl.northwestern.edu/netlogo/) [JMAB](https://sites.google.com/view/alessandro-caiani/java-macro-ab-simulation-toolkit), [DESMO-J](http://desmoj.sourceforge.net/home.html), [PMaude](https://alumnisssup-my.sharepoint.com/:u:/g/personal/andrea_vandin_santannapisa_it/EShosT_Ph4BAhHs9PmBf07MBBzeBIKNuVyrlJtiNLDvNZA?e=9nCH6P), [DEUS](https://github.com/dsg-unipr/deus/), [QFLAN](https://github.com/qflanTeam/QFLan), [RisQFLan](https://github.com/RisQFLan/RisQFLan/wiki), [ERODE](https://www.erode.eu/), [BioPEPA](http://homepages.inf.ed.ac.uk/jeh/Bio-PEPA/biopepa.html), [ONE](http://dl.acm.org/citation.cfm?id=2837039)
 
-### Examples of Considered models/simulatiors
+### Examples of Considered models/simulators
 MultiVeStA has been successfully applied in a wide range of domains including, e.g., 
 - economical agent-based models (see the replicability page in the right-menu), 
 - [engineering of highly-configurable systems](https://ieeexplore.ieee.org/document/8405597/), 
