@@ -1,13 +1,12 @@
 <h2 id="our-papers-on-multivesta">Our papers on MultiVeStA</h2>
 
 <ul>
+ <li>
+    <p><a href="https://www.sciencedirect.com/science/article/pii/S0165188922001634">Automated and Distributed Statistical Analysis of Economic Agent Based Models</a>, Andrea Vandin, Daniele Giachini, Francesco Lamperti, Francesca Chiaromonte, JEDC, 2022 <a href="https://arxiv.org/abs/2102.05405">[pre-print version]</a></p>
+  </li>
   <li>
     <p><a href="http://dl.acm.org/citation.cfm?id=2631884">MultiVeStA: Statistical Model Checking for Discrete Event Simulators</a>, Stefano Sebastio, Andrea Vandin, VALUETOOLS’13 (<strong>please cite this work</strong>) (<a href="http://eprints.imtlucca.it/1798/">extended version</a>)</p>
   </li>
- <li>
-    <p><a href="https://arxiv.org/abs/2102.05405">Automated and Distributed Statistical Analysis of Economic Agent Based Models [pre-print version]</a>, Andrea Vandin, Daniele Giachini, Francesco Lamperti, Francesca Chiaromonte, UNDER REVIEW 2022 </p>
-  </li>
-
   <li>
     <p><a href="https://www.dropbox.com/s/99my1wkjzkk0abk/IFM2017.pdf?dl=1">Transient and Steady-State Statistical Analysis for Discrete Event Simulators</a>, Stephen Gilmore, Daniel Reijsbergen, Andrea Vandin, IFM’17;</p>
   </li>
