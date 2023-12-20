@@ -11,8 +11,10 @@ If you are brave enough, you can it yourself
 2. If using a Mac or Linux machine, navigate to the extracted folder with a terminal, and open run.sh
 
 3. Inside run.sh, one has to change a few things:
-   - Not all java versions work. We tested it on java jdk 11, which can be downloaded here 
-   - In run.sh, replace the two occurrences of `/Library/Java/JavaVirtualMachines/jdk-11.0.14.jdk/Contents/Home/bin/java` with the right path where you have downloaded or installed the right version of java (if you are lucky, just writing `java` might work)
+   - Not all java versions work. 
+      - We tested it on java 11, which can be downloaded [here](https://www.oracle.com/java/technologies/downloads/#java11)
+      - It does not work with java 17
+   - In run.sh, replace the two occurrences of `/Library/Java/JavaVirtualMachines/jdk-11.0.14.jdk/Contents/Home/bin/java` with the right path where you have downloaded or installed the suggested version of java (if you are lucky, just writing `java` might work)
 
 4. One has to point to the folder bin/maci64 inside the installation folder of Matlab. Replace `/Applications/MATLAB_R2023a.app/bin/maci64` with the right path
 
@@ -49,3 +51,4 @@ In addition, 
   - `-ir 1` we will create intermediate CSV files after every 1 iteration of bs simulations
 
 
+This tutorial has been written with the contribution of __Lennart Fischer__ (lennart.fischer01@stud.uni-goettingen.de) and Andrea Vandin (andrea.vandin@santannapisa.it)
