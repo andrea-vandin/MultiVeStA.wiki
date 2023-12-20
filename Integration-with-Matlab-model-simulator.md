@@ -51,4 +51,6 @@ In addition, 
   - `-ir 1` we will create intermediate CSV files after every 1 iteration of bs simulations
 
 
-This tutorial has been written with the contribution of __Lennart Fischer__ (lennart.fischer01@stud.uni-goettingen.de) and Andrea Vandin (andrea.vandin@santannapisa.it)
+This tutorial has been written with the contribution of 
+- __Lennart Fischer__ (lennart.fischer01@stud.uni-goettingen.de) and 
+- Andrea Vandin (andrea.vandin@santannapisa.it)
