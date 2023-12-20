@@ -19,10 +19,12 @@ If you are brave enough, you can it yourself
 5. Save run.sh, and execute it from terminal. 
 
 
-MultiVeStA shall open a plot very similar to this:
+MultiVeStA shall open a plot very similar to the one on the right here:
+
+![Plot](https://github.com/andrea-vandin/MultiVeStA/blob/master/wiki/matlabMV.png)
 
 
-We can see that the number of heads and tails tend to be evenly picked. This is because we parametrized the system as being a fair coin (`setParams 0.5`, where 0.5 is the probability of extracting head). If we decrease 0.5 to 0.1, we will get a plot like this, where the number of heads is much lower than that of tails.
+We can see that the number of heads and tails tend to be evenly picked. This is because we parametrized the system as being a fair coin (`setParams 0.5`, where 0.5 is the probability of extracting head). If we decrease 0.5 to 0.1, we will get a plot like the one on the left about, where the number of heads is much lower than that of tails.
 
 Instructions on how to run on windows environments will follow.
 
