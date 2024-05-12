@@ -4,7 +4,7 @@
 * [Presentations](https://github.com/andrea-vandin/MultiVeStA/wiki/presentations)
 * Information usage
   * [Integration with Python model/simulator](https://github.com/andrea-vandin/MultiVeStA/wiki/Integration-with-Python-model-simulator)
-  * [Integration with Mesa model](https://github.com/andrea-vandin/MultiVeStA/wiki/Integration-with-Mesa-model-simulator)
+  * [Integration with Mesa model](https://github.com/andrea-vandin/MultiVeStA/wiki/Integration-with-Mesa-model)
   * [Integration with Matlab model/simulator](https://github.com/andrea-vandin/MultiVeStA/wiki/Integration-with-matlab-model-simulator)
   * [Integration with NetLogo model](https://github.com/andrea-vandin/MultiVeStA/wiki/Integration-with-NetLogo-model-simulator)
   * [Integration with R model/simulator](https://github.com/andrea-vandin/MultiVeStA/wiki/Integration-with-R-model-simulator)
