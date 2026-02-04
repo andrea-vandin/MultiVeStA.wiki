@@ -2,7 +2,7 @@
 
 __Contact us for detailed instructions (andrea.vandin@santannapisa.it)__
 
-If you are brave enough, you can it yourself
+If you are brave enough, you can try it yourself
 
 1. Download the archive containing a running version of MultiVeStA integrated with a simple matlab simulator of a coin tosser model ([matlabMultiVeStA.zip](https://alumnisssup-my.sharepoint.com/:u:/g/personal/andrea_vandin_santannapisa_it/EYFX41VdSM1ElPaZbfE3qr8By7LYnv2PQ7j0C6YGuJT15g?e=6X5TCg))
 
