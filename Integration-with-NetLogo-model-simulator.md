@@ -1,8 +1,24 @@
 In 2022, a Bachelor student of DTU Technical University of Denmark, supervised by Andrea Vandin and Marco Pangallo
-- Has integrated MultiVeStA with [NetLogo](https://ccl.northwestern.edu/netlogo/)
+- Has integrated MultiVeStA with [NetLogo](https://www.netlogo.org/)
 
 __As a result, any NetLogo model can be analysed using MultiVeStA__
 
-In 2023, this integration has been re-engineered and improved. It is going to be presented in a research paper under preparation
+Later, this integration has been re-engineered and improved, leading to a scientific paper on the integration of the two frameworks.
 
-More information will follow
+The tool-chain can be tested by downloading this archive
+- [distrMVNetLogo](distrMVNetLogo.zip)
+
+The archive contains
+- notesOnHowToRun.txt
+   - Detailed instructions on how to run the different analyses supported. Please note, the toolchain shall be run from command line
+- MultiQuaTEx
+   - A folder containing 'queries' to be analyzed by MultiVeStA. Indeed, the user should specify properties of interest to be analyzed using MultiVeStA's query language
+- NetLogo
+   - NetLogo models used in the draft. 
+   - A user could simply add new NetLogo models here. 
+   - As of the time of writing this page, MultiVeStA has been integrated with NetLogo 6.3.0. This means that it supports NetLogo models saved with such a version of NetLogo. This is actually not a hard constraint. If interested in integrating MultiVeStA with more recent versions of NetLogo, just write to us (andrea.vandin@santannapisa.it)
+- mvNetLogo.jar
+   - An executable Java archive containing the actual toolchain MultiVeStA-NetLogo.
+
+
+
