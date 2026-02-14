@@ -32,16 +32,16 @@ The archive contains
 
 # Plot for analysis on Wolves-Sheep-Grass
 - Estimation of the expected values (we show only the confidence intervals centered on the estimations)
-<img src="https://github.com/andrea-vandin/MultiVeStA/raw/master/wiki/NetLogo/WSG/meansAndCIs.png" width="700" alt="The analyses results for the wolf-sheep-grass model">
+<img src="https://github.com/andrea-vandin/MultiVeStA/raw/master/wiki/NetLogo/WSG/meansAndCIs.png" width="500" alt="The analyses results for the wolf-sheep-grass model">
 
 - Number of simulations necessary to get 95% confidence intervals of width at most 10
-<img src="https://github.com/andrea-vandin/MultiVeStA/raw/master/wiki/NetLogo/WSG/samples.png" width="700" alt="The number of simulations necessary for the wolf-sheep-grass model">
+<img src="https://github.com/andrea-vandin/MultiVeStA/raw/master/wiki/NetLogo/WSG/samples.png" width="500" alt="The number of simulations necessary for the wolf-sheep-grass model">
 
 
 # Plot for analysis on Anasazi
 - Estimation of the expected values (we show only the confidence intervals centered on the estimations)
-<img src="https://github.com/andrea-vandin/MultiVeStA/raw/master/wiki/NetLogo/Anasazi/meansAndCIs.png" width="700" alt="The analyses results for the Anasazi model">
+<img src="https://github.com/andrea-vandin/MultiVeStA/raw/master/wiki/NetLogo/Anasazi/meansAndCIs.png" width="500" alt="The analyses results for the Anasazi model">
 
 - Number of simulations necessary to get 95% confidence intervals of width at most 20 (for the blue ones) and 10 (for the red ones)
-<img src="https://github.com/andrea-vandin/MultiVeStA/raw/master/wiki/NetLogo/Anasazi/samples.png" width="700" alt="The number of simulations necessary for the anasazi model">
+<img src="https://github.com/andrea-vandin/MultiVeStA/raw/master/wiki/NetLogo/Anasazi/samples.png" width="500" alt="The number of simulations necessary for the anasazi model">
 
