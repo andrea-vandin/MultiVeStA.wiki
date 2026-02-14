@@ -28,5 +28,5 @@ The archive contains
    - Same as the .sh file, but for windows systems
 
 
-<img src="https://github.com/andrea-vandin/MultiVeStA/raw/master/wiki/NetLogo/meansAndCIs.png" width="700" alt="The analyses results for the wolf-sheep-grass model">
+<img src="https://github.com/andrea-vandin/MultiVeStA/raw/master/wiki/NetLogo/WSG/meansAndCIs.png" width="700" alt="The analyses results for the wolf-sheep-grass model">
 
