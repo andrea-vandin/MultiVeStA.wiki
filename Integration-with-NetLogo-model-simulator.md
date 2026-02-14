@@ -1,9 +1,8 @@
 In 2022, a Bachelor student of DTU Technical University of Denmark, supervised by Andrea Vandin and Marco Pangallo
 - Has integrated MultiVeStA with [NetLogo](https://www.netlogo.org/)
 
-__As a result, any NetLogo model can be analysed using MultiVeStA__
-
-Later, this integration has been re-engineered and improved, leading to a scientific paper on the integration of the two frameworks.
+Later, this integration has been re-engineered and improved, 
+- leading to a scientific paper on the integration of the two frameworks.
 
 The tool-chain can be tested by downloading this archive
 - [ distrMVNetLogo.zip ](https://alumnisssup-my.sharepoint.com/:u:/g/personal/andrea_vandin_santannapisa_it/IQDPWlAY_4TPS5g0XiWOkhvSAV9GB4XxVibLLvpfWugDLwQ?e=CFnP4F)
