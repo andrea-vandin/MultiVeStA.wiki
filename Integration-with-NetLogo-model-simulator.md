@@ -9,26 +9,26 @@ The tool-chain can be tested by downloading this archive
 - [distrMVNetLogo](distrMVNetLogo.zip)
 
 The archive contains
-- notesOnHowToRun.txt
+- `notesOnHowToRun.txt`
    - Detailed instructions on how to run the different analyses supported. Please note, the toolchain shall be run from command line
-- MultiQuaTEx
+- `MultiQuaTEx`
    - A folder containing 'queries' to be analyzed by MultiVeStA. Indeed, the user should specify properties of interest to be analyzed using MultiVeStA's query language
-- NetLogo
+- `NetLogo`
    - NetLogo models used in the draft. 
    - A user could simply add new NetLogo models here. 
    - As of the time of writing this page, MultiVeStA has been integrated with NetLogo 6.3.0. This means that it supports NetLogo models saved with such a version of NetLogo. This is actually not a hard constraint. If interested in integrating MultiVeStA with more recent versions of NetLogo, just write to us (andrea.vandin@santannapisa.it)
-- mvNetLogo.jar
+- `mvNetLogo.jar`
    - An executable Java archive containing the actual toolchain MultiVeStA-NetLogo.
 - executables:
-  - runWolfSheepGrass.sh (simple test)
+  - `runWolfSheepGrass.sh` (simple test)
      - An executable bash file to perform simple analyses on the classic Wolf Sheep Grass model. 
        - This should work on both mac and linux machines
      - By running it from terminal, it will estimate the expected value of wolves/sheeps/grass in all time steps 0, 10, 20, ... 1000
      - A plot like the one below will be shown
-  - runWolfSheepGrass.bat  (simple test)
+  - `runWolfSheepGrass.bat`  (simple test)
      - Same as the .sh file, but for windows systems
-  - runMac.sh
-     - This sh file contains, commented out, a number of commands to run different analyses
+  - `runMac.sh`
+     - This sh file contains a number of commands to run different analyses. Decomment the one of interest removing the \# symbol
 
 # Plot for analysis on Wolves-Sheep-Grass
 - Estimation of the expected values (we show only the confidence intervals centered on the estimations)
