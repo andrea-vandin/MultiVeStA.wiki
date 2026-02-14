@@ -6,7 +6,7 @@ __As a result, any NetLogo model can be analysed using MultiVeStA__
 Later, this integration has been re-engineered and improved, leading to a scientific paper on the integration of the two frameworks.
 
 The tool-chain can be tested by downloading this archive
-- [distrMVNetLogo.zip](distrMVNetLogo.zip)
+- [ distrMVNetLogo.zip ](distrMVNetLogo.zip)
 
 The archive contains
 - `notesOnHowToRun.txt`
