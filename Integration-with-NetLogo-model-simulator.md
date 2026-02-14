@@ -19,6 +19,12 @@ The archive contains
    - As of the time of writing this page, MultiVeStA has been integrated with NetLogo 6.3.0. This means that it supports NetLogo models saved with such a version of NetLogo. This is actually not a hard constraint. If interested in integrating MultiVeStA with more recent versions of NetLogo, just write to us (andrea.vandin@santannapisa.it)
 - mvNetLogo.jar
    - An executable Java archive containing the actual toolchain MultiVeStA-NetLogo.
-
+- runWolfSheepGrass.sh
+   - An executable bash file to perform simple analyses on the classic Wolf Sheep Grass model. 
+     - This should work on both mac and linux machines
+   - By running it from terminal, it will estimate the expected value of wolves/sheeps/grass in all time steps 0, 10, 20, ... 1000
+   - A plot like the one below will be shown
+- runWolfSheepGrass.bat
+   - Same as the .sh file, but for windows systems
 
 
