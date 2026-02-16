@@ -2,7 +2,7 @@ This page presents the integration of MultiVeStA with [NetLogo](https://www.netl
 - This integration has been presented in a scientific publication currently under review.
 
 The tool-chain can be tested by downloading this archive
-- [ distrMVNetLogo.zip ](https://alumnisssup-my.sharepoint.com/:u:/g/personal/andrea_vandin_santannapisa_it/IQDPWlAY_4TPS5g0XiWOkhvSAV9GB4XxVibLLvpfWugDLwQ?e=CFnP4F)
+- [ distrMVNetLogo.zip ](https://alumnisssup-my.sharepoint.com/:u:/g/personal/andrea_vandin_santannapisa_it/IQDPWlAY_4TPS5g0XiWOkhvSAV9GB4XxVibLLvpfWugDLwQ?e=kodjDn)
 
 The archive contains
 - `notesOnHowToRun.txt`
