@@ -1,0 +1,28 @@
+MultiVeStA has a proprietary query language to express properties of interest. Here we provide information on it.
+
+See, e.g., this paper, for an overview 
+- https://github.com/andrea-vandin/MultiVeStA/wiki/Integration-with-Mesa
+
+MultiQuaTEx is a practitioner-oriented query language, or quantitative logic, to express quantitative temporal formulas. 
+See~\cite{DBLP:journals/entcs/AghaMS06} for a discussion on the relation among the transient fragments of MultiQuaTEx, CSL, and PCTL. 
+
+This is an example of query for _transient analysis_ from \cite{mesa}
+
+>`ObsAtStep(step,obs) =`
+>`	if ( s.rval("steps") == step )`
+>`		then s.rval(obs)`
+>`		else next(ObsAtStep(step,obs)) fi ;`
+>`eval parametric(E[ ObsAtStep(x,"avg_distance_from_centroid")],E[ MyProperty(x,"avg_visible_neighbors")],x,1,5,601);`
+
+
+Lines 1-4 specify a \emph{recursive temporal operator} `ObsAtStep(step,obs)`, while line 5 specifies that the steps to consider are all from 1 to 601, with increment 5 (120 steps of interest overall). Instead, the two observations \cf{obs} to be studied in these steps are  \cf{avg\_distance\_from\_centroid} and \cf{avg\_visible\_neighbors} discussed in Section~\ref{sec:obsPred}. 
+%
+Line 5 instructs \mv{} to evaluate the expected value of several instances of the temporal operator. 
+
+The temporal operator will be unrolled for each of the 120 steps of interest and for the two observations,  (\cf{ObsAtStep(1,obs)}, \ldots, \cf{ObsAtStep(601,obs)}), leading to 240 independent estimations.
+Each instance will undergo the shown recursive if-then-else computation: whenever the simulation is in the corresponding step, \cf{s.rval(obs)} will trigger the execution of method  \cf{eval} in Listing~\ref{lst:snipped_boids_model}, otherwise the \cf{next} in line 4 will trigger the execution of one step of simulation (method \cf{next}), and the operator will be re-evaluated in the obtained simulation state. 
+- This is one of the most common temporal operators defined in MultiQuaTEx.
+
+We ask \mv{} to estimate each of these 240 expected values with 95\% confidence intervals (CIs) of width at most 1.   At the same time, we impose a maximum number of simulations (600). \mv{} will keep performing rounds of 30 simulations, each time evaluating the estimates and CIs. As soon as the CI of an estimate gets smaller than 1, it is not considered anymore. \mv{} completes its analysis as soon as all estimates reach the required CI width, or upon performing 600 simulations (possibly returning a CIs larger than 1). Clearly, each of the 240 estimations might require a different number of simulations, and in some cases 600 simulations might not be enough to bound the CI width to 1. 
+%
+The choice of setting $\delta=1$ and maximum number of simulations 600 has been made arbitrarily for the sake of presentation. In practice, this could be tuned as follow: one could impose a smaller $\delta$, no limit on the number of simulations, and ask \mv{} to produce CSV files with estimations and CI widths computed after every round of 30 simulations. Then, one could either wait for all 240 estimations to reach the required CI width, or terminate the analysis when the latter round or simulations gave satisfactory CI widths. 
