@@ -43,5 +43,5 @@ This are two examples of queries for _steady state analysis_ from the above pape
 Our goal in the above paper was to confirm that the Schelling model, and in particular the ratio of happy agents, stabilizes over time. We did this using the steady-state analysis capabilities of MultiVeStA.
 We used these two MultiQuaTEx queries. 
 For the first query, MultiVeStA runs `autoRD`. For the second, MultiVeStA runs `autoBM`. See this paper for details on the two algorithms
-- 
+- https://github.com/andrea-vandin/MultiVeStA/wiki/Automated-and-Distributed-Statistical-Analysis-of-Economic-Agent-Based-Models
 
