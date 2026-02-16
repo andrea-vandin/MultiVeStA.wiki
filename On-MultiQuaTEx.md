@@ -8,11 +8,11 @@ See~\cite{DBLP:journals/entcs/AghaMS06} for a discussion on the relation among t
 
 This is an example of query for _transient analysis_ from \cite{mesa}
 
->`ObsAtStep(step,obs) =`
->`	if ( s.rval("steps") == step )`
->`		then s.rval(obs)`
->`		else next(ObsAtStep(step,obs)) fi ;`
->`eval parametric(E[ ObsAtStep(x,"avg_distance_from_centroid")],E[ MyProperty(x,"avg_visible_neighbors")],x,1,5,601);`
+>1: `ObsAtStep(step,obs) =`<br/>
+>2: `	if ( s.rval("steps") == step )`<br/>
+>3: `		then s.rval(obs)`<br/>
+>4: `		else next(ObsAtStep(step,obs)) fi ;`<br/>
+>5: `eval parametric(E[ ObsAtStep(x,"avg_distance_from_centroid")],E[ MyProperty(x,"avg_visible_neighbors")],x,1,5,601);`<br/>
 
 
 Lines 1-4 specify a \emph{recursive temporal operator} `ObsAtStep(step,obs)`, while line 5 specifies that the steps to consider are all from 1 to 601, with increment 5 (120 steps of interest overall). Instead, the two observations \cf{obs} to be studied in these steps are  \cf{avg\_distance\_from\_centroid} and \cf{avg\_visible\_neighbors} discussed in Section~\ref{sec:obsPred}. 
