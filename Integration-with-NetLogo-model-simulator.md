@@ -1,8 +1,5 @@
-In 2022, a Bachelor student of DTU Technical University of Denmark, supervised by Andrea Vandin and Marco Pangallo
-- Has integrated MultiVeStA with [NetLogo](https://www.netlogo.org/)
-
-Later, this integration has been re-engineered and improved, 
-- leading to a scientific paper on the integration of the two frameworks.
+This page presents the integration of MultiVeStA with [NetLogo](https://www.netlogo.org/), a very popular framework for the modeling and analysis of agent-based models (aka multi-agent systems).
+- This integration has been presented in a scientific publication currently under review.
 
 The tool-chain can be tested by downloading this archive
 - [ distrMVNetLogo.zip ](https://alumnisssup-my.sharepoint.com/:u:/g/personal/andrea_vandin_santannapisa_it/IQDPWlAY_4TPS5g0XiWOkhvSAV9GB4XxVibLLvpfWugDLwQ?e=CFnP4F)
@@ -28,6 +25,7 @@ The archive contains
      - Same as the .sh file, but for windows systems
   - `runMac.sh`
      - This sh file contains a number of commands to run different analyses. Decomment the one of interest removing the \# symbol
+     - This file contains one command per _type_ of analysis in the draft, allowing to replicate directly a relevant part of the analyses in the draft. The user can replicate all experiments by updating the scripts with different parameterizations.
 
 # Plot for analysis on Wolves-Sheep-Grass
 - Estimation of the expected values (we show only the confidence intervals centered on the estimations)
@@ -44,3 +42,8 @@ The archive contains
 - Number of simulations necessary to get 95% confidence intervals of width at most 20 (for the blue ones) and 10 (for the red ones)
 <img src="https://github.com/andrea-vandin/MultiVeStA/raw/master/wiki/NetLogo/Anasazi/samples.png" width="500" alt="The number of simulations necessary for the anasazi model">
 
+
+--- 
+
+This project arises from a Bachelor project from 2022 at DTU Technical University of Denmark, supervised by Andrea Vandin and Marco Pangallo. 
+The integration has then been re-performed and re-engineered leading to the current integration of MultiVeStA with [NetLogo](https://www.netlogo.org/). This led to a scientific paper on the integration of the two frameworks.
