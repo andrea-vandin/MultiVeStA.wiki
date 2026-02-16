@@ -17,7 +17,7 @@ The archive contains
    - An executable Java archive containing the actual toolchain MultiVeStA-NetLogo.
 - executables:
   - `runWolfSheepGrass.sh` (simple test)
-     - An executable bash file to perform simple analyses on the classic Wolf Sheep Grass model. 
+     - An executable bash file, for Mac o Linux, to perform simple analyses on the classic Wolf Sheep Grass model. 
        - This should work on both mac and linux machines
      - By running it from terminal, it will estimate the expected value of wolves/sheeps/grass in all time steps 0, 10, 20, ... 1000
      - A plot like the one below will be shown
