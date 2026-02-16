@@ -6,6 +6,8 @@ See, e.g., this paper, for an overview
 MultiQuaTEx is a practitioner-oriented query language, or quantitative logic, to express quantitative temporal formulas. 
 See the paper above for references about a discussion on the relation among the transient fragments of MultiQuaTEx, CSL, and PCTL. 
 
+## Transient analysis
+
 This is an example of query for _transient analysis_ from \cite{mesa}
 
 >1: `ObsAtStep(step,obs) =`<br/>
@@ -26,3 +28,6 @@ Each instance will undergo the shown recursive if-then-else computation: wheneve
 We ask MultiVeStA to estimate each of these 240 expected values with 95\% confidence intervals (CIs) of width at most 1.   At the same time, we impose a maximum number of simulations (600). MultiVeStA will keep performing rounds of 30 simulations, each time evaluating the estimates and CIs. As soon as the CI of an estimate gets smaller than 1, it is not considered anymore. MultiVeStA completes its analysis as soon as all estimates reach the required CI width, or upon performing 600 simulations (possibly returning a CIs larger than 1). Clearly, each of the 240 estimations might require a different number of simulations, and in some cases 600 simulations might not be enough to bound the CI width to 1. 
 %
 The choice of setting $\delta=1$ and maximum number of simulations 600 has been made arbitrarily for the sake of presentation. In practice, this could be tuned as follow: one could impose a smaller $\delta$, no limit on the number of simulations, and ask MultiVeStA to produce CSV files with estimations and CI widths computed after every round of 30 simulations. Then, one could either wait for all 240 estimations to reach the required CI width, or terminate the analysis when the latter round or simulations gave satisfactory CI widths. 
+
+## Steady state analysis
+
