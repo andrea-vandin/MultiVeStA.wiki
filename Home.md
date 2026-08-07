@@ -70,6 +70,15 @@ Please [contact us](mailto:andrea.vandin@santannapisa.it) for information on
 
 **We will reply shortly**
 
+## License
+
+MultiVeStA is made available in binary form for non-commercial research and educational use.
+
+MultiVeStA extends PVeStA, which is based on VESTA. The MultiVeStA license grants rights only to the portions of the software for which the MultiVeStA copyright holder is entitled to grant such rights. Any VESTA- or PVeStA-derived components remain subject to their applicable upstream licensing terms.
+
+Commercial use and redistribution are not permitted unless separately authorized.
+
+See the `LICENSE` file included with the MultiVeStA distribution for the complete terms.
 
 
 ---
