@@ -78,7 +78,7 @@ MultiVeStA extends PVeStA and contains portions derived from VESTA/PVeStA. Distr
 
 The license permits use of MultiVeStA for research, education, and other non-commercial scholarly purposes.
 
-See the `LICENSE` file included with the MultiVeStA distribution for the complete terms.
+See the `License` folder included with the MultiVeStA distribution [and in this website](https://github.com/andrea-vandin/MultiVeStA/tree/master/license) for the complete terms.
 
 
 
