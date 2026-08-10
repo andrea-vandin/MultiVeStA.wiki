@@ -1,8 +1,7 @@
 This page presents the integration of MultiVeStA with [NetLogo](https://www.netlogo.org/), a very popular framework for the modeling and analysis of agent-based models (aka multi-agent systems).
 - This integration has been presented in a scientific publication currently under review.
 
-The tool-chain can be tested by downloading this archive
-- [ distrMVNetLogo.zip ](https://alumnisssup-my.sharepoint.com/:u:/g/personal/andrea_vandin_santannapisa_it/IQDPWlAY_4TPS5g0XiWOkhvSAV9GB4XxVibLLvpfWugDLwQ?e=kodjDn)
+The tool-chain can be tested by downloading [this permanent archive on Zenodo]()
 
 The archive contains
 - `notesOnHowToRun.txt`
@@ -26,6 +25,8 @@ The archive contains
   - `runMac.sh`
      - This sh file contains a number of commands to run different analyses. Decomment the one of interest removing the \# symbol
      - This file contains one command per _type_ of analysis in the draft, allowing to replicate directly a relevant part of the analyses in the draft. The user can replicate all experiments by updating the scripts with different parameterizations.
+  - `License`
+     - The license of MultiVeStA
 
 # Plot for analysis on Wolves-Sheep-Grass
 - Estimation of the expected values (we show only the confidence intervals centered on the estimations)
