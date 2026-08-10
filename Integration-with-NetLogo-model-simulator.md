@@ -1,7 +1,8 @@
 This page presents the integration of MultiVeStA with [NetLogo](https://www.netlogo.org/), a very popular framework for the modeling and analysis of agent-based models (aka multi-agent systems).
-- This integration has been presented in a scientific publication currently under review.
+- This integration has been presented in the following scientific publication: Statistical Model Checking of NetLogo Models. Marco Pangallo, Daniele Giachini, Andrea Vandin.
 
 The tool-chain can be tested by downloading [this permanent archive on Zenodo]()
+- This archive contains replicability material for the paper.
 
 The archive contains
 - `notesOnHowToRun.txt`
